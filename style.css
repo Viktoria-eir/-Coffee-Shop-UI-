@@ -1,0 +1,126 @@
+body{
+        background-image: url(backb.avif);
+}
+
+.header {
+    display: flex;
+    justify-content: center;
+}
+.heading {
+    color: red;
+    display: flex;
+    justify-content: center;
+}
+
+h1 {
+    font-family: "Dancing Script", cursive;
+    font-size: 60px;
+    margin-top: 10px;
+    color: red;
+    
+    
+}
+.container {
+    display: flex;
+}
+.item{
+height: 90vh;
+background-size: cover;
+background-position: center;
+font-family: "Dancing Script",cursive;
+flex: 1;
+margin: 5px;
+position: relative;
+
+}
+h4 {
+    position:absolute;
+    top:15px;
+    left: 40px;
+    background-color:#fff;
+    color: red;
+    font-size: 0px;
+    
+}
+h3 {
+    position: absolute;
+        top: 15px;
+        left: 40px;
+        background-color: #fff;
+        color: red;
+        font-size: 0px;
+}
+.par {
+    position: absolute;
+    top: 100px;
+    left: 40px;
+    background-color: #fff;
+    color:red;
+    font-size: 0px;
+    
+}
+.prise {
+    position: absolute;
+    bottom: 40px;
+    left: 40px;
+    background-color: #fff;
+    color: red;
+    font-size: 0px;
+  
+}
+.selected {
+    flex: 4;
+}
+.selected h4 {
+    font-size: 30px;
+    transition: all 1s ease-in;
+    opacity: 1;
+}
+.selected .par {
+    font-size: 25px;
+    transition: all 1s ease-in;
+}
+.selected .prise {
+    font-size: 30px;
+    transition: all 1s ease-in;
+}
+
+label {
+    font-family: "Dancing Script", cursive;
+    font-size: 30px;
+
+}
+
+.text-input {
+    background-color: #f9fae6;
+    border:none;
+    padding: 12px 10px;
+    margin: 4%;
+}
+
+.btn {
+    font-family: "Dancing Script", cursive;
+    font-size: 40px;
+    background-color: #f9fae6;
+    flex: 1;
+    color: red;
+}
+.one {
+    background-image: url(Espresso.avif);
+}
+
+.two {
+    background-image: url(Americano.avif);
+}
+.three {
+    background-image: url(Cappuccino.avif);
+}
+.four {
+    background-image: url(Latte.avif);
+}
+.five {
+    background-image: url(Flat\ White.avif);
+}
+.six {
+    background-image: url(cocoa.avif);
+}
